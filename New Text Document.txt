@@ -1,7 +1,0 @@
-Github password--> PriyaVivu@11_05
-
-newman run Products.postman_collection.json -d product_data.json -g workspace.postman_globals.json -r htmlextra --reporter-htmlextra-export ./results/report.html --reporter-htmlextra-browserTitle="Store API Test Report" --reporter-htmlextra-title="Store API Test Summary"
-
-
-
-
